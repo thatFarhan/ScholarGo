@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.ViewProfileFragment"
+    android:background="@color/lightBackground"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primaryBtn"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/profilePicture"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/baseline_person"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="12dp"/>
+
+        <TextView
+            android:id="@+id/displayName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Farhan"
+            android:textStyle="bold"
+            android:layout_toEndOf="@id/profilePicture"
+            android:textColor="@color/white"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="\@thatfarhan"
+            android:layout_toEndOf="@id/profilePicture"
+            android:layout_below="@id/displayName"
+            android:textColor="#FEF8F9"/>
+
+        <ImageView
+            android:id="@+id/editBtn"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@drawable/baseline_edit_note"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginTop="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/myAccountBox"
+        android:background="@color/white"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="20dp">
+
+        <ImageView
+            android:id="@+id/myAccountImage"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/baseline_person"
+            android:backgroundTint="@color/primary01"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/darkText"
+            android:text="Akun Saya"
+            android:layout_toEndOf="@id/myAccountImage"
+            android:layout_centerVertical="true"/>
+        
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/baseline_chevron_left"
+            android:backgroundTint="@color/primary01"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:rotation="180"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginTop="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/historyBox"
+        android:background="@color/white"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="20dp">
+
+        <ImageView
+            android:id="@+id/historyImage"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/baseline_history"
+            android:backgroundTint="@color/primary01"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/darkText"
+            android:text="Riwayat Beasiswa"
+            android:layout_toEndOf="@id/historyImage"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/baseline_chevron_left"
+            android:backgroundTint="@color/primary01"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:rotation="180"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginTop="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/notificationBox"
+        android:background="@color/white"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="12dp">
+
+        <ImageView
+            android:id="@+id/notificationImage"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/baseline_notifications"
+            android:backgroundTint="@color/primary01"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/darkText"
+            android:text="Notifikasi"
+            android:layout_toEndOf="@id/notificationImage"
+            android:layout_centerVertical="true"/>
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginTop="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/contactBox"
+        android:background="@color/white"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="20dp">
+
+        <ImageView
+            android:id="@+id/contactImage"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/baseline_email"
+            android:backgroundTint="@color/primary01"
+            android:layout_marginEnd="40dp"
+            android:layout_centerVertical="true"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/darkText"
+            android:text="Kontak Kami"
+            android:layout_toEndOf="@id/contactImage"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:background="@drawable/baseline_chevron_left"
+            android:backgroundTint="@color/primary01"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true"
+            android:rotation="180"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_marginTop="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/logOutBox"
+        android:background="@color/white"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="20dp">
+
+        <RelativeLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true">
+
+            <ImageView
+                android:id="@+id/logOutImage"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="12dp"
+                android:src="@drawable/baseline_logout"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="16sp"
+                android:textColor="#F53E3E"
+                android:text="Log Out"
+                android:layout_toEndOf="@id/logOutImage"
+                android:layout_centerVertical="true"/>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+</LinearLayout>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:backgroundTint="@color/white"
+    app:cardCornerRadius="24dp"
+    android:layout_marginHorizontal="20dp"
+    android:layout_marginBottom="20dp"
+    android:elevation="4dp">
+    
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ImageView
+            android:id="@+id/previewImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder"/>
+
+        <RelativeLayout
+            android:id="@+id/nameBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/previewImage"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:id="@+id/scholarshipText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Beasiswa Unggulan Kemendikbud"
+                android:fontFamily="@font/poppins_bold"
+                android:textSize="18sp"
+                android:textColor="@color/primaryBtn"
+                android:layout_toStartOf="@id/bookmarkBtn"/>
+
+            <ImageView
+                android:id="@+id/bookmarkBtn"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/outline_bookmark_border"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"/>
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/providerText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Kementerian Pendidikan dan Kebudayaan"
+            android:layout_below="@id/nameBox"
+            android:layout_marginHorizontal="16dp"
+            android:textColor="@color/secondary01"/>
+
+        <ImageView
+            android:id="@+id/calendarImage"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:background="@drawable/baseline_calendar_month"
+            android:backgroundTint="#008774"
+            android:layout_below="@id/providerText"
+            android:layout_marginTop="2dp"
+            android:layout_marginStart="16dp"/>
+
+        <TextView
+            android:id="@+id/deadlineText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Deadline: 30 Sep 2024"
+            android:layout_below="@id/providerText"
+            android:layout_toEndOf="@id/calendarImage"
+            android:layout_marginHorizontal="8dp"
+            android:textColor="#FF1B1B"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/deadlineText"
+            android:id="@+id/detailBtn"
+            android:text="Lihat Detail"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/primaryBtn"
+            android:textSize="14sp"
+            android:fontFamily="@font/poppins"
+            app:cornerRadius="10dp"
+            android:layout_margin="16dp"
+            android:paddingVertical="12dp"/>
+
+    </RelativeLayout>
+
+</com.google.android.material.card.MaterialCardView>

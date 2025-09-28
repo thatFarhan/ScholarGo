@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="@color/white"
+    android:gravity="center">
+    <RelativeLayout
+        android:id="@+id/icon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/background_toga_ripple"
+        android:gravity="center">
+        <ImageView
+            android:id="@+id/registerInstitution"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/graduate_cap"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/welcomeText1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/icon"
+        android:fontFamily="@font/poppins_bold"
+        android:text="Temukan Beasiswa,\nWujudkan Mimpi"
+        android:textAlignment="center"
+        android:textColor="@color/primary01"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginTop="12dp"/>
+    <TextView
+        android:id="@+id/welcomeText2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/welcomeText1"
+        android:fontFamily="@font/poppins"
+        android:text="ScholarGo membantu kamu menemukan\nbeasiswa dengan cepat dan mudah.\nSemua peluang terbaik kini ada di\ngenggaman."
+        android:layout_centerHorizontal="true"
+        android:textAlignment="center"
+        android:textSize="15sp"
+        android:textColor="@color/secondary01"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnNext"
+        android:layout_below="@id/welcomeText2"
+        android:backgroundTint="@color/primary01"
+        android:text="Selanjutnya"
+        android:fontFamily="@font/poppins"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:paddingHorizontal="50dp"
+        android:paddingVertical="15dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:textSize="16sp"
+        app:cornerRadius="10dp"/>
+
+</RelativeLayout>

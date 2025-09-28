@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:id="@+id/bottom_sheet_layout"
+    android:background="@drawable/background_sheet"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_bold"
+        android:textSize="20sp"
+        android:text="Filter"
+        android:textColor="@color/darkText"
+        android:layout_marginVertical="16dp"
+        android:layout_marginHorizontal="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/primary03"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jenjang"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkText"
+        android:layout_marginTop="16dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        app:singleSelection="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        app:chipSpacing="5dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/d3Chip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D3"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/d4Chip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="D4"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/s1Chip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S1"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/s2Chip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S2"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Minimum IPK"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkText"
+        android:layout_marginTop="16dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        app:singleSelection="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        app:chipSpacing="5dp"
+        android:id="@+id/minimumIpkBox">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/noMinimumChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tanpa minimum"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/lessThanThreeChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="&lt;3.0"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/moreThanThreeChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=">3.0"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Semester"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkText"
+        android:layout_marginTop="16dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/sememsterBox"
+        android:layout_width="255dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        app:chipSpacing="5dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/oneChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="1"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/twoChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="2"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/threeChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="3"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/fourChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="4"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/fiveChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="5"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/sixChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="6"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/sevenChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="7"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/eightChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="8"
+            android:textAppearance="@style/chipText"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipBackgroundColor="@color/bg_chip_state_list"
+            app:chipCornerRadius="6dp"
+            app:chipEndPadding="12dp"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Deadline"
+        android:layout_marginHorizontal="20dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/darkText"
+        android:layout_marginTop="16dp"/>
+
+    <com.google.android.material.chip.ChipGroup
+        app:singleSelection="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        app:chipSpacing="5dp"
+        android:id="@+id/deadlineBox">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/closestChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terdekat"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/furthestChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Terlama"
+            app:chipCornerRadius="6dp"
+            android:textColor="@color/text_chip_state_list"
+            app:checkedIconEnabled="false"
+            app:chipMinHeight="44dp"
+            app:chipStartPadding="12dp"
+            app:chipEndPadding="12dp"
+            android:textAppearance="@style/chipText"
+            android:checkable="true"
+            app:chipBackgroundColor="@color/bg_chip_state_list"/>
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <CheckBox
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Surat Keterangan Tidak Mampu (SKTM)"
+        android:textColor="@color/secondary01"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginVertical="6dp"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/applyBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/primaryBtn"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginBottom="20dp"
+        android:text="Terapkan"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:paddingVertical="12dp"
+        app:cornerRadius="10dp"/>
+
+</LinearLayout>

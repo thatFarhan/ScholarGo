@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center">
+        <shape android:shape="oval">
+            <size android:width="275dp" android:height="275dp"/>
+            <solid android:color="@color/primary04" />
+        </shape>
+    </item>
+
+    <item
+        android:gravity="center">
+        <shape android:shape="oval">
+            <size android:width="235dp" android:height="235dp"/>
+            <solid android:color="@color/primary03" />
+        </shape>
+    </item>
+
+    <item
+        android:gravity="center">
+        <shape android:shape="oval">
+            <size android:width="185dp" android:height="185dp"/>
+            <solid android:color="@color/primary02" />
+        </shape>
+    </item>
+
+</layer-list>
